@@ -169,11 +169,11 @@ Ask questions about ESCOM's syllabi in plain Spanish and get answers grounded in
 ### Lately
 
 <!-- recent:start -->
-- [SerengetiSim](https://github.com/AaronUgalde/SerengetiSim) · Simulador depredador-presa: boids, neuroevolución y réplica de Olson et al. (C++/WASM) <sub>C++ · today</sub>
-- [pictograms-annotator](https://github.com/AaronUgalde/pictograms-annotator) <sub>Python · 13 days ago</sub>
-- [Proyecto-Paralelo](https://github.com/AaronUgalde/Proyecto-Paralelo) <sub>TeX · 17 days ago</sub>
-- [portafolio](https://github.com/AaronUgalde/portafolio) <sub>HTML · 20 days ago</sub>
-- [SalonesLibresESCOM](https://github.com/AaronUgalde/SalonesLibresESCOM) <sub>Kotlin · 20 days ago</sub>
+- [SwarmConfusion](https://github.com/AaronUgalde/SwarmConfusion) · Réplica y extensión de Olson et al. 2013/2016: confusión del depredador y evolución de enjambres (C++/WASM) <sub>C++ · today</sub>
+- [pictograms-annotator](https://github.com/AaronUgalde/pictograms-annotator) <sub>Python · 14 days ago</sub>
+- [Proyecto-Paralelo](https://github.com/AaronUgalde/Proyecto-Paralelo) <sub>TeX · 18 days ago</sub>
+- [portafolio](https://github.com/AaronUgalde/portafolio) <sub>HTML · 21 days ago</sub>
+- [SalonesLibresESCOM](https://github.com/AaronUgalde/SalonesLibresESCOM) <sub>Kotlin · 21 days ago</sub>
 <!-- recent:end -->
 
 <sub>This list and the Codeforces card are refreshed daily by <a href="./.github/workflows/update-readme.yml">a small workflow</a> in this repo.</sub>
