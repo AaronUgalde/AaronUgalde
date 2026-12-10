@@ -6,6 +6,7 @@
 <p align="center"><samp>
   <a href="https://portafoliohuron.netlify.app/">portfolio</a> ·
   <a href="https://www.linkedin.com/in/ugalde-tellez-aaron-b76567353">linkedin</a> ·
+  <a href="https://orcid.org/0009-0005-5045-630X">orcid</a> ·
   <a href="mailto:aaronugaldet@gmail.com">aaronugaldet@gmail.com</a>
 </samp></p>
 
