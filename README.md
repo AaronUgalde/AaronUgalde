@@ -22,6 +22,34 @@ into Airflow so it runs over 85,000+ learning activities without anyone babysitt
 Outside of that I compete in ICPC and teach at ESCOM's algorithms club and its AI club, GAIA.
 I'm open to relocating.
 
+### Right now
+
+<a href="https://github.com/AaronUgalde/SwarmConfusion">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/swarm-dark.svg">
+    <img alt="SwarmConfusion: an evolved prey swarm milling around a predator that can't pick a target" src="./assets/swarm-light.svg" width="100%">
+  </picture>
+</a>
+
+<p><img src="https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++17"> <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" alt="WebAssembly"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Genetic_algorithms-30363D?style=flat-square" alt="Genetic algorithms"></p>
+
+**[SwarmConfusion](https://github.com/AaronUgalde/SwarmConfusion)** is where most of my evenings go. Olson et al. (2013)
+found that, in their model, prey only evolved to swarm when the predator could be confused by many
+targets at once. I rebuilt the model from scratch to find out whether that is a rule or a side effect
+of the predator they chose.
+
+- **Short answer after 762 runs:** it depends on the predator. Against one with exact information that
+  turns slowly, swarms evolve with no confusion at all. Make it agile and confusion becomes necessary.
+  Against Olson's binary-retina predator it is necessary every time. With Olson's arena I reproduce
+  their swarm density.
+- **One engine, two targets:** dependency-free C++17, deterministic given the seed. Native for the
+  genetic algorithm, compiled to WebAssembly for a viewer that runs the evolved brains live in the browser.
+- **Built for long runs:** every generation checkpoints, and a run killed with `kill -9` resumes
+  bit-for-bit identical. A GitHub Actions workflow fans experiments out over many jobs and relaunches
+  itself for up to 30 stages, so a 25,000-generation run fits inside 6-hour job limits.
+- **Still open:** reconciling with Li et al. (2023), where at equal speeds the predator barely hunts and
+  no swarm appears.
+
 ### Things I've built
 
 #### 🚇 [MetroAR-CDMX](https://github.com/AaronUgalde/MetroAR-CDMX)
@@ -153,6 +181,26 @@ Ask questions about ESCOM's syllabi in plain Spanish and get answers grounded in
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+**[kwcasa](https://github.com/AaronUgalde/kwcasa)**
+
+<p><img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C"> <img src="https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++17"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi"> <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32"> <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT"> <img src="https://img.shields.io/badge/Buildroot-30363D?style=flat-square" alt="Buildroot"></p>
+
+A home energy and climate monitor that has to survive blackouts: a Raspberry Pi reads the main circuit every 5 s, ESP32 nodes report each room, and a read-only Linux image with watchdogs brings it back on its own.
+
+</td>
+<td width="50%" valign="top">
+
+**[SalonesLibresESCOM](https://github.com/AaronUgalde/SalonesLibresESCOM)**
+
+<p><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"></p>
+
+Find an empty classroom at ESCOM right now or at any day and time: a floor-by-floor map colored by the official schedules, scraped and cleaned by a Python pipeline. Works offline.
+
+</td>
+</tr>
 </table>
 
 <a href="https://codeforces.com/profile/LicAaron">
@@ -164,16 +212,16 @@ Ask questions about ESCOM's syllabi in plain Spanish and get answers grounded in
 
 ### Toolbox
 
-<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/SQL-30363D?style=flat-square" alt="SQL"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"> <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/PostGIS-30363D?style=flat-square" alt="PostGIS"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow"> <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks"> <img src="https://img.shields.io/badge/AWS_SageMaker-232F3E?style=flat-square" alt="AWS SageMaker"> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"> <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"> <img src="https://img.shields.io/badge/sentence--transformers-30363D?style=flat-square" alt="sentence-transformers"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/SHAP-30363D?style=flat-square" alt="SHAP"> <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white" alt="FAISS"> <img src="https://img.shields.io/badge/NetworkX-30363D?style=flat-square" alt="NetworkX"></p>
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C"> <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" alt="WebAssembly"> <img src="https://img.shields.io/badge/SQL-30363D?style=flat-square" alt="SQL"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"> <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/PostGIS-30363D?style=flat-square" alt="PostGIS"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow"> <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks"> <img src="https://img.shields.io/badge/AWS_SageMaker-232F3E?style=flat-square" alt="AWS SageMaker"> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"> <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"> <img src="https://img.shields.io/badge/sentence--transformers-30363D?style=flat-square" alt="sentence-transformers"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"> <img src="https://img.shields.io/badge/SHAP-30363D?style=flat-square" alt="SHAP"> <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white" alt="FAISS"> <img src="https://img.shields.io/badge/NetworkX-30363D?style=flat-square" alt="NetworkX"></p>
 
 ### Lately
 
 <!-- recent:start -->
 - [SwarmConfusion](https://github.com/AaronUgalde/SwarmConfusion) · Réplica y extensión de Olson et al. 2013/2016: confusión del depredador y evolución de enjambres (C++/WASM) <sub>HTML · today</sub>
-- [pictograms-annotator](https://github.com/AaronUgalde/pictograms-annotator) <sub>Python · 16 days ago</sub>
-- [Proyecto-Paralelo](https://github.com/AaronUgalde/Proyecto-Paralelo) <sub>TeX · 20 days ago</sub>
-- [portafolio](https://github.com/AaronUgalde/portafolio) <sub>HTML · 23 days ago</sub>
-- [SalonesLibresESCOM](https://github.com/AaronUgalde/SalonesLibresESCOM) <sub>Kotlin · 23 days ago</sub>
+- [pictograms-annotator](https://github.com/AaronUgalde/pictograms-annotator) · App web para que alumnos representen oraciones en español con pictogramas de ARASAAC: propuestas automáticas, catálogo por temas, seguimiento de avance y exportación <sub>Python · 16 days ago</sub>
+- [Proyecto-Paralelo](https://github.com/AaronUgalde/Proyecto-Paralelo) · Libro de 7 capítulos para la materia de Cómputo Paralelo (ESCOM-IPN) en LaTeX: entregas por capítulo y compilación final en un solo libro <sub>TeX · 20 days ago</sub>
+- [portafolio](https://github.com/AaronUgalde/portafolio) · Mi portafolio personal como AI Engineer, con casos de estudio de MetroAR, kwcasa, reactor-http y cv-tailor-mcp <sub>HTML · 23 days ago</sub>
+- [SalonesLibresESCOM](https://github.com/AaronUgalde/SalonesLibresESCOM) · Android app (Kotlin + Jetpack Compose) to find an empty classroom at ESCOM-IPN: floor-by-floor map colored by live schedule occupancy. Works offline <sub>Kotlin · 23 days ago</sub>
 <!-- recent:end -->
 
 <sub>This list and the Codeforces card are refreshed daily by <a href="./.github/workflows/update-readme.yml">a small workflow</a> in this repo.</sub>
