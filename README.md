@@ -218,11 +218,11 @@ Find an empty classroom at ESCOM right now or at any day and time: a floor-by-fl
 ### Lately
 
 <!-- recent:start -->
-- [SwarmConfusion](https://github.com/AaronUgalde/SwarmConfusion) · Réplica y extensión de Olson et al. 2013/2016: confusión del depredador y evolución de enjambres (C++/WASM) <sub>HTML · yesterday</sub>
-- [pictograms-annotator](https://github.com/AaronUgalde/pictograms-annotator) · App web para que alumnos representen oraciones en español con pictogramas de ARASAAC: propuestas automáticas, catálogo por temas, seguimiento de avance y exportación <sub>Python · 20 days ago</sub>
-- [Proyecto-Paralelo](https://github.com/AaronUgalde/Proyecto-Paralelo) · Libro de 7 capítulos para la materia de Cómputo Paralelo (ESCOM-IPN) en LaTeX: entregas por capítulo y compilación final en un solo libro <sub>TeX · 25 days ago</sub>
-- [portafolio](https://github.com/AaronUgalde/portafolio) · Mi portafolio personal como AI Engineer, con casos de estudio de MetroAR, kwcasa, reactor-http y cv-tailor-mcp <sub>HTML · 27 days ago</sub>
-- [SalonesLibresESCOM](https://github.com/AaronUgalde/SalonesLibresESCOM) · Android app (Kotlin + Jetpack Compose) to find an empty classroom at ESCOM-IPN: floor-by-floor map colored by live schedule occupancy. Works offline <sub>Kotlin · 28 days ago</sub>
+- [SwarmConfusion](https://github.com/AaronUgalde/SwarmConfusion) · Réplica y extensión de Olson et al. 2013/2016: confusión del depredador y evolución de enjambres (C++/WASM) <sub>HTML · 2 days ago</sub>
+- [pictograms-annotator](https://github.com/AaronUgalde/pictograms-annotator) · App web para que alumnos representen oraciones en español con pictogramas de ARASAAC: propuestas automáticas, catálogo por temas, seguimiento de avance y exportación <sub>Python · 22 days ago</sub>
+- [Proyecto-Paralelo](https://github.com/AaronUgalde/Proyecto-Paralelo) · Libro de 7 capítulos para la materia de Cómputo Paralelo (ESCOM-IPN) en LaTeX: entregas por capítulo y compilación final en un solo libro <sub>TeX · 26 days ago</sub>
+- [portafolio](https://github.com/AaronUgalde/portafolio) · Mi portafolio personal como AI Engineer, con casos de estudio de MetroAR, kwcasa, reactor-http y cv-tailor-mcp <sub>HTML · 29 days ago</sub>
+- [SalonesLibresESCOM](https://github.com/AaronUgalde/SalonesLibresESCOM) · Android app (Kotlin + Jetpack Compose) to find an empty classroom at ESCOM-IPN: floor-by-floor map colored by live schedule occupancy. Works offline <sub>Kotlin · 29 days ago</sub>
 <!-- recent:end -->
 
 <sub>This list and the Codeforces card are refreshed daily by <a href="./.github/workflows/update-readme.yml">a small workflow</a> in this repo.</sub>
